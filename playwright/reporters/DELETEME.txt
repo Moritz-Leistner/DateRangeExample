@@ -1,0 +1,1 @@
+Insert custom reporters here, like our playwright-axe-reporter (https://code.siemens.com/simpl/simpl-element/-/blob/main/playwright/reporters/playwright-axe-reporter.ts?ref_type=heads)
